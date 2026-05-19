@@ -1,3 +1,6 @@
+EXCEPT THIS SINGLE LINE EVERYTHING WAS WRITEN BY AI
+
+
 # GG.deals on Steam
 
 Rozszerzenie Chrome, ktore pokazuje najnizsza cene z GG.deals przy cenie gry na stronie Steam.
