@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "GG.deals on Steam",
+  "version": "0.1.0",
+  "description": "Pokazuje najnizsza cene z GG.deals obok ceny gry na stronie Steam.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.gg.deals/*",
+    "https://gg.deals/*",
+    "https://store.steampowered.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://store.steampowered.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
