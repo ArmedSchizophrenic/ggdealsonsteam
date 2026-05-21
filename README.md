@@ -17,7 +17,7 @@ Rozszerzenie Chrome, ktore pokazuje najnizsza cene z GG.deals przy cenie gry na 
 1. Otworz `chrome://extensions`
 2. Wlacz `Developer mode`
 3. Kliknij `Load unpacked`
-4. Wskaz ten katalog: `/home/adrn/Documents/projects/extensions/ggdeals`
+4. Wskaz ten katalog: `The ai was pointing out a location of the extension inside MY project folder, so it wouldn't work for you xD. Just unzip the extension and select the unzipped folder`
 5. Otworz `Details` rozszerzenia i `Extension options`, albo kliknij link `ustawienia` pokazany na stronie Steam
 6. Wpisz swoj klucz API GG.deals i zapisz
 
